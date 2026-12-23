@@ -1,0 +1,11 @@
+:root {
+  color-scheme: light;
+  color: #202820;
+  background: #f7f7f1;
+  font-family: system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+button { font: inherit; }
+:focus-visible { outline: 2px solid #397049; outline-offset: 4px; }
